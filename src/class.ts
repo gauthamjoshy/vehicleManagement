@@ -4,7 +4,7 @@ export abstract class Vehicle {
         protected brand: string,
         private manufacturedYear: number,
     ) {}
-    abstract calculateMaintenanceCost(): number;
+    abstract calculateMaintenanceCost(mielage: number): number;
     abstract start(): void;
 
     getAge(): number {
