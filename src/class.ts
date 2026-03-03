@@ -7,7 +7,8 @@ export abstract class Vehicle {
     abstract calculateMaintenanceCost(mielage: number): number;
     abstract start(): void;
 
-    getAge(): number {
-        return new Date().getFullYear() - this.manufacturedYear
+    getAge(): void {
+        console.log(`The manufactured date is ${new Date}, in the year ${this.manufacturedYear}`);
+        
     }
 }
