@@ -12,11 +12,12 @@ export class Car extends Vehicle {
     }
 
     calculateMaintenanceCost(mielage: number): number {
-        return (this.doors * 50) + mielage
+        return (this.doors * 50) + mielage;
     }
 
     start(): void {
-        console.log(`The ${this.brand} with fuel type ${this.fuelType} has started...!`);
-        
+        console.log(
+            `The ${this.brand} with fuel type ${this.fuelType} has started...!`,
+        );
     }
 }
