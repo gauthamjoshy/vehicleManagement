@@ -1,5 +1,7 @@
 import { Vehicle } from "../class";
+import { Logger } from "../decorators/classDecorator";
 
+@Logger
 export class Car extends Vehicle {
     constructor(
         id: string,
