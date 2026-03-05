@@ -1,10 +1,12 @@
 import { Vehicle } from "../class";
 import { Logger } from "../decorators/classDecorator";
+import { ReadOnly } from "../decorators/readOnlyDecorator";
 import { validate } from "../decorators/validateDecorator";
 
 @Logger
 export class Car extends Vehicle {
-    
+    @ReadOnly
+    owner!: string
 
     constructor(
         id: string,
@@ -14,6 +16,7 @@ export class Car extends Vehicle {
         private fuelType: "Petrol" | "Diesel",
     ) {
         super(id, brand, manufacturedYear);
+        this.owner = "Me of course"
     }
 
     @validate

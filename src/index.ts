@@ -9,6 +9,8 @@ car1.getAge()
 console.log(car1.calculateMaintenanceCost(12));
 
 car1.start()
+console.log(car1.owner);
+
 
 
 // bike
