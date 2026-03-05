@@ -4,6 +4,8 @@ import { validate } from "../decorators/validateDecorator";
 
 @Logger
 export class Car extends Vehicle {
+    
+
     constructor(
         id: string,
         brand: string,
