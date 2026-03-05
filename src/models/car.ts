@@ -6,7 +6,7 @@ import { validate } from "../decorators/validateDecorator";
 @Logger
 export class Car extends Vehicle {
     @ReadOnly
-    owner!: string
+    owner: string = "Me of course"
 
     constructor(
         id: string,
@@ -16,7 +16,6 @@ export class Car extends Vehicle {
         private fuelType: "Petrol" | "Diesel",
     ) {
         super(id, brand, manufacturedYear);
-        this.owner = "Me of course"
     }
 
     @validate
