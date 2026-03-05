@@ -1,5 +1,6 @@
 import { Vehicle } from "../class";
 import { Logger } from "../decorators/classDecorator";
+import { validate } from "../decorators/validateDecorator";
 
 @Logger
 export class Car extends Vehicle {
@@ -13,6 +14,7 @@ export class Car extends Vehicle {
         super(id, brand, manufacturedYear);
     }
 
+    @validate
     calculateMaintenanceCost(mielage: number): number {
         return (this.doors * 50) + mielage;
     }
