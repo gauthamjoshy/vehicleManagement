@@ -1,5 +1,6 @@
-export function ReadOnly(target: any, propertyKey: string){
+export function ReadOnly(target: any, propertyKey: string) {
     Object.defineProperty(target, propertyKey, {
-        writable: false
-    })
+        value: "Me of course", 
+        writable: false,
+    });
 }
